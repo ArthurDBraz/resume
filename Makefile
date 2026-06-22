@@ -4,7 +4,7 @@ PDF=resume.pdf
 all: $(PDF)
 
 $(PDF): $(TYP)
-	typst compile $(TYP)
+	typst compile $(TYP) .build/$(PDF)
 
 clean:
-	rm -f $(PDF)
+	rm -f ./build/$(PDF)

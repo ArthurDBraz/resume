@@ -4,16 +4,19 @@
 // replacing the lightweight helpers below with the template's equivalents.
 // =============================================================================
 
+#let accent = rgb("#1F4E79")
+#let primary = rgb("#333333")
+
 #set document(title: "Arthur Diehl Braz — Resume", author: "Arthur Diehl Braz")
 #set page(paper: "us-letter", margin: (x: 0.75in, y: 0.75in))
-#set text(font: "New Computer Modern", size: 11pt)
+#set text(font: "Inter", size: 11pt, fill: primary)
 #set par(justify: true, leading: 0.65em)
 
 // ---- Generic helpers (replace with template equivalents) --------------------
 
 #let section(title) = [
   #v(0.6em)
-  #text(size: 14pt, weight: "bold", smallcaps(title))
+  #text(size: 14pt, weight: "bold", smallcaps(title), fill: accent)
   #v(-0.2em)
   #line(length: 100%, stroke: 0.5pt)
   #v(0.2em)
@@ -42,7 +45,7 @@
 // ---- Header -----------------------------------------------------------------
 
 #align(center)[
-  #text(size: 22pt, weight: "bold")[Arthur Diehl Braz] \
+  #text(size: 22pt, weight: "bold", fill: accent)[Arthur Diehl Braz] \
   #v(0.2em)
   Porto Alegre, Brazil #h(0.5em) • #h(0.5em)
   #link("mailto:arthurdiehl@gmail.com")[arthurdiehl\@gmail.com] #h(0.5em)
