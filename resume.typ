@@ -28,8 +28,9 @@
     align: (left, right),
     [*#title* #h(0.3em) | #h(0.3em) #company],
     [#emph(dates)],
+    [#emph(location)],
+    [],
   )
-  #emph(location) \
 ]
 
 #let edu(degree: "", school: "", location: "", year: "") = [
@@ -38,8 +39,9 @@
     align: (left, right),
     [*#school* — #degree],
     [#emph(year)],
+    [#emph(location)],
+    [],
   )
-  #emph(location) \
 ]
 
 // ---- Header -----------------------------------------------------------------
