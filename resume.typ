@@ -55,11 +55,9 @@
 
 #section("Professional Summary")
 
-Results-driven Senior Full-Stack Engineer with 8+ years of experience designing,
-developing, and deploying scalable enterprise software solutions. Adept at
-leading end-to-end software development lifecycles using modern frameworks and
-cloud platforms. Expert in .NET, Angular, JavaScript, SQL, MongoDB, and CI/CD
-automation. Proven success working in Agile teams across international,
+Senior Software Engineer with 9 years of experience building distributed systems,
+cloud-native applications, and enterprise-scale platforms using Go, C\#, Kubernetes,
+AWS, Kafka, and microservice architectures. Proven success working in Agile teams across international,
 cross-functional environments. Experienced in cloud-native development,
 microservices, DevOps practices, and asynchronous event-driven architecture.
 Seeking senior engineering roles with technology-forward companies prioritizing
@@ -109,9 +107,9 @@ innovation, scalability, and performance.
 - Developed and maintained distributed Key Management Systems (KMS) in Go
   (Golang), supporting multi-region deployments and high-security workloads,
   including solutions used by U.S. government agencies.
-- Managed and supported applications running in Kubernetes and Service Mesh
-  environments, contributing to service reliability, observability, security,
-  and scalability across microservices-based platforms.
+- Operated and enhanced Kubernetes-based services within a service mesh architecture
+  supporting 20+ dependent microservices, improving reliability, observability,
+  security, and scalability across the platform.
 - Built and maintained cloud-native solutions leveraging AWS services such as
   Amazon S3, DynamoDB, and AWS Secrets Manager, ensuring secure and reliable
   management of application data and secrets.
