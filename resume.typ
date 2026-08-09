@@ -8,7 +8,7 @@
 #let primary = rgb("#333333")
 
 #set document(title: "Arthur Diehl Braz — Resume", author: "Arthur Diehl Braz")
-#set page(paper: "us-letter", margin: (x: 0.75in, y: 0.75in))
+#set page(paper: "us-letter", margin: (x: 0.7in, y: 0.7in))
 #set text(font: "Inter", size: 11pt, fill: primary)
 #set par(justify: true, leading: 0.65em)
 
@@ -26,6 +26,7 @@
   #grid(
     columns: (1fr, auto),
     align: (left, right),
+    row-gutter: 0.4em,
     [*#title* #h(0.3em) | #h(0.3em) #company],
     [#emph(dates)],
     [#emph(location)],
@@ -37,6 +38,7 @@
   #grid(
     columns: (1fr, auto),
     align: (left, right),
+    row-gutter: 0.4em,
     [*#school* — #degree],
     [#emph(year)],
     [#emph(location)],
