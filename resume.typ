@@ -10,7 +10,7 @@
 #set document(title: "Arthur Diehl Braz — Resume", author: "Arthur Diehl Braz")
 #set page(paper: "us-letter", margin: (x: 0.7in, y: 0.7in))
 #set text(font: "Inter", size: 11pt, fill: primary)
-#set par(justify: true, leading: 0.65em)
+#set par(justify: false, leading: 0.65em)
 
 // ---- Generic helpers (replace with template equivalents) --------------------
 
