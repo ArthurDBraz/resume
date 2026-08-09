@@ -20,6 +20,7 @@
   #v(-0.2em)
   #line(length: 100%, stroke: 0.5pt)
   #v(0.2em)
+  #parbreak()
 ]
 
 #let job(title: "", company: "", location: "", dates: "") = [
@@ -32,6 +33,7 @@
     [#emph(location)],
     [],
   )
+  #parbreak()
 ]
 
 #let edu(degree: "", school: "", location: "", year: "") = [
@@ -44,6 +46,7 @@
     [#emph(location)],
     [],
   )
+  #parbreak()
 ]
 
 // ---- Header -----------------------------------------------------------------
