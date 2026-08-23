@@ -111,6 +111,8 @@ innovation, scalability, and performance.
   location: "São Leopoldo, Brazil",
   dates: "Jan 2026 – Present",
 )
+- Member of the SAP Concur Platform Engineering, contributing to tooling and
+  infrastructure that enables engineering teams to deploy services on Kubernetes.
 - Developed and maintained distributed Key Management Systems (KMS) in Go
   (Golang), supporting multi-region deployments and high-security workloads,
   including solutions used by U.S. government agencies.
